@@ -22,7 +22,7 @@
  
 ### 系统演示
 
-![输入图片说明](images/kyhospital-demo.png)
+![输入图片说明](https://gitee.com/WanYueKeJi/wanyue-kyhospital-uniapp/raw/master/kyhospital-demo333.png)
     
 
  ### 演示地址
