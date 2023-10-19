@@ -28,7 +28,7 @@
  ### 演示地址
 
  - 后台地址: <a target="_blank" href="https://kyhospital.sdwanyue.com/admin">https://kyhospital.sdwanyue.com/admin</a> 账号: demo 密码: 123456
- - 后台仓库地址: <a target="_blank" href="https://gitee.com/WanYueKeJi/Wanyue-knowledge-payment-admin">点击此处</a>
+ - UNIAPP仓库地址: <a target="_blank" href="https://gitee.com/WanYueKeJi/wanyue-kyhospital-uniapp">点击此处</a>
  
   
  ### 项目介绍 
